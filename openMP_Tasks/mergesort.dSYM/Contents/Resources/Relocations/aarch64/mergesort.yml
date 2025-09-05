@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/maltescharf/Documents/ProgrammingProjects/OpenMP-Programming/openMP_Tasks/mergesort'
+relocations:     []
+...
